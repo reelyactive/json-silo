@@ -14,7 +14,7 @@
     "Schema.org",
     "JSON-LD"
   ],
-  "version": "1.3.1",
+  "version": "1.3.2",
   "engines": {
     "node": ">=18.17.0"
   },
@@ -28,9 +28,9 @@
   },
   "dependencies": {
     "esmapdb": "^0.4.0",
-    "express": "^5.2.1",
-    "multer": "^2.2.0",
-    "sharp": "^0.35.3"
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {},
   "bugs": {
